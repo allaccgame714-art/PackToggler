@@ -102,7 +102,7 @@ class MainActivity : Activity() {
         return false
     }
 
-    private fun showWorlds() = runOnUiThread {
+    private fun showWorlds(): Unit = runOnUiThread {
         root.removeAllViews()
         text("Chọn map", bold = true, size = 22f)
         Thread {
